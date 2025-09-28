@@ -1,0 +1,118 @@
+Qué es un Array?
+Un array es como una lista ordenada donde puedes guardar múltiples valores. Cada valor tiene una posición (índice) que empieza desde 0.
+
+// Crear un array de frutas
+let frutas = ["manzana", "banana", "naranja", "uva"];
+
+console.log(frutas[0]); // "manzana" - posición 0
+console.log(frutas[2]); // "naranja" - posición 2
+
+ ¿Qué es un Objeto?
+Un objeto es como una caja donde guardas información relacionada. Cada pieza de información tiene un nombre (propiedad) y un valor.
+
+// Crear un objeto de persona
+let persona = {
+    nombre: "María",
+    edad: 25,
+    ciudad: "Madrid",
+    esEstudiante: true
+};
+
+console.log(persona.nombre); // "María"
+console.log(persona.edad);   // 25
+
+Cómo Recorrer un Array
+let colores = ["rojo", "azul", "verde", "amarillo"];
+
+for (let i = 0; i < colores.length; i++) {
+    console.log("Color en posición " + i + ": " + colores[i]);
+}
+
+Con forEach (más moderno)
+colores.forEach(function(color, indice) {
+    console.log(`Color ${indice + 1}: ${color}`);
+});
+
+for (let color of colores) {
+    console.log("Me gusta el color: " + color);
+}
+
+Cómo Recorrer un Objeto
+Con for...in
+let coche = {
+    marca: "Toyota",
+    modelo: "Corolla",
+    año: 2020,
+    color: "rojo"
+};
+
+for (let propiedad in coche) {
+    console.log(propiedad + ": " + coche[propiedad]);
+}
+
+Con Object.keys()
+Object.keys(coche).forEach(function(propiedad) {
+    console.log(`${propiedad}: ${coche[propiedad]}`);
+});
+
+Array de Objetos (Combinando ambos)
+// Array de objetos (estudiantes)
+let estudiantes = [
+    {
+        nombre: "Ana",
+        edad: 20,
+        curso: "JavaScript",
+        notas: [8, 9, 7]
+    },
+    {
+        nombre: "Carlos",
+        edad: 22,
+        curso: "JavaScript",
+        notas: [6, 8, 7]
+    },
+    {
+        nombre: "Laura",
+        edad: 21,
+        curso: "JavaScript",
+        notas: [9, 10, 8]
+    }
+];
+
+Cómo Recorrer un Array de Objetos
+Con forEach
+
+estudiantes.forEach(function(estudiante, index) {
+    console.log(`Estudiante ${index + 1}: ${estudiante.nombre}`);
+    console.log(`Edad: ${estudiante.edad}`);
+    console.log("---");
+});
+
+Con for...of
+for (let estudiante of estudiantes) {
+    console.log(`${estudiante.nombre} tiene ${estudiante.notas.length} notas`);
+}
+
+Ejercicio Práctico
+// Tu turno: crea un array de objetos de libros
+let biblioteca = [
+    {
+        titulo: "El Quijote",
+        autor: "Cervantes",
+        año: 1605,
+        leido: true
+    },
+    {
+        titulo: "Cien años de soledad",
+        autor: "García Márquez",
+        año: 1967,
+        leido: false
+    }
+    // ¡Agrega más libros aquí!
+];
+
+// Recorre la biblioteca y muestra solo los libros no leídos
+biblioteca.forEach(function(libro) {
+    if (!libro.leido) {
+        console.log(`Debes leer: "${libro.titulo}" de ${libro.autor}`);
+    }
+});

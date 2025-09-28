@@ -1,0 +1,1768 @@
+[
+    {
+        "id": 1,
+        "nombre": "Bulbasaur",
+        "tipo": ["planta", "veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+        "formas": []
+    },
+    {
+        "id": 2,
+        "nombre": "Ivysaur",
+        "tipo": ["planta", "veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+        "formas": []
+    },
+    {
+        "id": 3,
+        "nombre": "Venusaur",
+        "tipo": ["planta", "veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+        "formas": []
+    },
+    {
+        "id": 4,
+        "nombre": "Charmander",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+        "formas": []
+    },
+    {
+        "id": 5,
+        "nombre": "Charmeleon",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+        "formas": []
+    },
+    {
+        "id": 6,
+        "nombre": "Charizard",
+        "tipo": ["fuego", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+        "formas": []
+    },
+    {
+        "id": 7,
+        "nombre": "Squirtle",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+        "formas": []
+    },
+    {
+        "id": 8,
+        "nombre": "Wartortle",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+        "formas": []
+    },
+    {
+        "id": 9,
+        "nombre": "Blastoise",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+        "formas": []
+    },
+    {
+        "id": 19,
+        "nombre": "Rattata",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["siniestro", "normal"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10091.png"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "nombre": "Raticate",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["siniestro", "normal"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10092.png"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "nombre": "Pikachu",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+        "formas": []
+    },
+    {
+        "id": 26,
+        "nombre": "Raichu",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["electrico", "psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10100.png"
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "nombre": "Sandshrew",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["hielo", "acero"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10101.png"
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "nombre": "Sandslash",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["hielo", "acero"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10102.png"
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "nombre": "Vulpix",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["hielo"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10103.png"
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "nombre": "Ninetales",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["hielo", "hada"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10104.png"
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "nombre": "Diglett",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["tierra", "acero"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10105.png"
+            }
+        ]
+    }
+    ,
+    {
+        "id": 51,
+        "nombre": "Dugtrio",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["tierra", "acero"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10106.png"
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "nombre": "Meowth",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["siniestro"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10107.png"
+            },
+            {
+                "forma": "Galar",
+                "tipo": ["acero"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10108.png"
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "nombre": "Persian",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["siniestro"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10109.png"
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "nombre": "Growlithe",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["fuego", "roca"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png"
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "nombre": "Arcanine",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["fuego", "roca"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10230.png"
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "nombre": "Geodude",
+        "tipo": ["roca", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["roca", "electrico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10110.png"
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "nombre": "Graveler",
+        "tipo": ["roca", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["roca", "electrico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10111.png"
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "nombre": "Golem",
+        "tipo": ["roca", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["roca", "electrico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10112.png"
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "nombre": "Slowpoke",
+        "tipo": ["agua", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10195.png"
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "nombre": "Slowbro",
+        "tipo": ["agua", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["veneno", "psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10196.png"
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "nombre": "Grimer",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/88.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["veneno", "siniestro"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10113.png"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "nombre": "Muk",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["veneno", "siniestro"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10114.png"
+            }
+        ]
+    },
+    {
+        "id": 100,
+        "nombre": "Voltorb",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["electrico", "planta"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10232.png"
+            }
+        ]
+    },
+    {
+        "id": 101,
+        "nombre": "Electrode",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/101.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["electrico", "planta"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10233.png"
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "nombre": "Exeggutor",
+        "tipo": ["planta", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/103.png",
+        "formas": [
+            {
+                "forma": "Alola",
+                "tipo": ["planta", "dragon"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10115.png"
+            }
+        ]
+    },
+    {
+    "id": 105,
+    "nombre": "Marowak",
+    "tipo": ["tierra"],
+    "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/105.png",
+    "formas": [
+        {
+            "forma": "Alola",
+            "tipo": ["fuego", "fantasma"],
+            "imagen": ""
+        }
+    ]
+},
+    {
+        "id": 110,
+        "nombre": "Weezing",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/110.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["veneno", "hada"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10197.png"
+            }
+        ]
+    },
+    {
+        "id": 122,
+        "nombre": "Mr. Mime",
+        "tipo": ["psiquico", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["hielo", "psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10198.png"
+            }
+        ]
+    },
+    {
+        "id": 144,
+        "nombre": "Articuno",
+        "tipo": ["hielo", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["psiquico", "volador"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10199.png"
+            }
+        ]
+    },
+    {
+        "id": 145,
+        "nombre": "Zapdos",
+        "tipo": ["electrico", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["lucha", "volador"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10200.png"
+            }
+        ]
+    },
+    {
+        "id": 146,
+        "nombre": "Moltres",
+        "tipo": ["fuego", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/146.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["siniestro", "volador"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10201.png"
+            }
+        ]
+    },
+    {
+        "id": 150,
+        "nombre": "Mewtwo",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/150.png",
+        "formas": []
+    }
+,
+
+    {
+        "id": 151,
+        "nombre": "Mew",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png",
+        "formas": []
+    },
+    {
+        "id": 152,
+        "nombre": "Chikorita",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/152.png",
+        "formas": []
+    },
+    {
+        "id": 153,
+        "nombre": "Bayleef",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/153.png",
+        "formas": []
+    },
+    {
+        "id": 154,
+        "nombre": "Meganium",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/154.png",
+        "formas": []
+    },
+    {
+        "id": 155,
+        "nombre": "Cyndaquil",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/155.png",
+        "formas": []
+    },
+    {
+        "id": 156,
+        "nombre": "Quilava",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/156.png",
+        "formas": []
+    },
+    {
+        "id": 157,
+        "nombre": "Typhlosion",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/157.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["fuego", "fantasma"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10234.png"
+            }
+        ]
+    },
+    {
+        "id": 158,
+        "nombre": "Totodile",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/158.png",
+        "formas": []
+    },
+    {
+        "id": 159,
+        "nombre": "Croconaw",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/159.png",
+        "formas": []
+    },
+    {
+        "id": 160,
+        "nombre": "Feraligatr",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/160.png",
+        "formas": []
+    },
+    {
+        "id": 172,
+        "nombre": "Pichu",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/172.png",
+        "formas": []
+    },
+    {
+        "id": 175,
+        "nombre": "Togepi",
+        "tipo": ["hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/175.png",
+        "formas": []
+    },
+    {
+        "id": 176,
+        "nombre": "Togetic",
+        "tipo": ["hada", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/176.png",
+        "formas": []
+    },
+    {
+        "id": 179,
+        "nombre": "Mareep",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/179.png",
+        "formas": []
+    },
+    {
+        "id": 180,
+        "nombre": "Flaaffy",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/180.png",
+        "formas": []
+    },
+    {
+        "id": 181,
+        "nombre": "Ampharos",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/181.png",
+        "formas": []
+    },
+    {
+        "id": 194,
+        "nombre": "Wooper",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/194.png",
+        "formas": [
+            {
+                "forma": "Paldea",
+                "tipo": ["veneno", "tierra"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10249.png"
+            }
+        ]
+    },
+    {
+        "id": 195,
+        "nombre": "Quagsire",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/195.png",
+        "formas": []
+    },
+    {
+        "id": 200,
+        "nombre": "Misdreavus",
+        "tipo": ["fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/200.png",
+        "formas": []
+    }
+,
+    {
+        "id": 201,
+        "nombre": "Unown",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/201.png",
+        "formas": [
+            {
+                "forma": "Todas las letras",
+                "tipo": ["psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/201-a.png"
+            }
+        ]
+    },
+    {
+        "id": 202,
+        "nombre": "Wobbuffet",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/202.png",
+        "formas": []
+    },
+    {
+        "id": 206,
+        "nombre": "Dunsparce",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/206.png",
+        "formas": []
+    },
+    {
+        "id": 208,
+        "nombre": "Steelix",
+        "tipo": ["acero", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/208.png",
+        "formas": []
+    },
+    {
+        "id": 212,
+        "nombre": "Scizor",
+        "tipo": ["bicho", "acero"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/212.png",
+        "formas": []
+    },
+    {
+        "id": 214,
+        "nombre": "Heracross",
+        "tipo": ["bicho", "lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/214.png",
+        "formas": []
+    },
+    {
+        "id": 215,
+        "nombre": "Sneasel",
+        "tipo": ["siniestro", "hielo"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/215.png",
+        "formas": [
+            {
+                "forma": "Hisui",
+                "tipo": ["lucha", "veneno"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10232.png"
+            }
+        ]
+    },
+    {
+        "id": 228,
+        "nombre": "Houndour",
+        "tipo": ["siniestro", "fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/228.png",
+        "formas": []
+    },
+    {
+        "id": 229,
+        "nombre": "Houndoom",
+        "tipo": ["siniestro", "fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/229.png",
+        "formas": []
+    },
+    {
+        "id": 230,
+        "nombre": "Kingdra",
+        "tipo": ["agua", "dragon"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/230.png",
+        "formas": []
+    },
+    {
+        "id": 233,
+        "nombre": "Porygon2",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/233.png",
+        "formas": []
+    },
+    {
+        "id": 235,
+        "nombre": "Smeargle",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/235.png",
+        "formas": []
+    },
+    {
+        "id": 241,
+        "nombre": "Miltank",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/241.png",
+        "formas": []
+    },
+    {
+        "id": 243,
+        "nombre": "Raikou",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/243.png",
+        "formas": []
+    },
+    {
+        "id": 244,
+        "nombre": "Entei",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/244.png",
+        "formas": []
+    },
+    {
+        "id": 245,
+        "nombre": "Suicune",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/245.png",
+        "formas": []
+    },
+    {
+        "id": 246,
+        "nombre": "Larvitar",
+        "tipo": ["roca", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/246.png",
+        "formas": []
+    },
+    {
+        "id": 247,
+        "nombre": "Pupitar",
+        "tipo": ["roca", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/247.png",
+        "formas": []
+    },
+    {
+        "id": 248,
+        "nombre": "Tyranitar",
+        "tipo": ["roca", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/248.png",
+        "formas": []
+    },
+    {
+        "id": 249,
+        "nombre": "Lugia",
+        "tipo": ["psiquico", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/249.png",
+        "formas": []
+    },
+    {
+        "id": 250,
+        "nombre": "Ho-Oh",
+        "tipo": ["fuego", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/250.png",
+        "formas": []
+    },
+    {
+        "id": 251,
+        "nombre": "Celebi",
+        "tipo": ["psiquico", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/251.png",
+        "formas": []
+    }
+,
+    {
+        "id": 252,
+        "nombre": "Treecko",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/252.png",
+        "formas": []
+    },
+    {
+        "id": 253,
+        "nombre": "Grovyle",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/253.png",
+        "formas": []
+    },
+    {
+        "id": 254,
+        "nombre": "Sceptile",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/254.png",
+        "formas": []
+    },
+    {
+        "id": 255,
+        "nombre": "Torchic",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/255.png",
+        "formas": []
+    },
+    {
+        "id": 256,
+        "nombre": "Combusken",
+        "tipo": ["fuego", "lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/256.png",
+        "formas": []
+    },
+    {
+        "id": 257,
+        "nombre": "Blaziken",
+        "tipo": ["fuego", "lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/257.png",
+        "formas": []
+    },
+    {
+        "id": 258,
+        "nombre": "Mudkip",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/258.png",
+        "formas": []
+    },
+    {
+        "id": 259,
+        "nombre": "Marshtomp",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/259.png",
+        "formas": []
+    },
+    {
+        "id": 260,
+        "nombre": "Swampert",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/260.png",
+        "formas": []
+    },
+    {
+        "id": 261,
+        "nombre": "Poochyena",
+        "tipo": ["siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/261.png",
+        "formas": []
+    },
+    {
+        "id": 262,
+        "nombre": "Mightyena",
+        "tipo": ["siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/262.png",
+        "formas": []
+    },
+    {
+        "id": 263,
+        "nombre": "Zigzagoon",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/263.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["siniestro", "normal"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10182.png"
+            }
+        ]
+    },
+    {
+        "id": 264,
+        "nombre": "Linoone",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/264.png",
+        "formas": [
+            {
+                "forma": "Galar",
+                "tipo": ["siniestro", "normal"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10183.png"
+            }
+        ]
+    },
+    {
+        "id": 265,
+        "nombre": "Wurmple",
+        "tipo": ["bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/265.png",
+        "formas": []
+    },
+    {
+        "id": 266,
+        "nombre": "Silcoon",
+        "tipo": ["bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/266.png",
+        "formas": []
+    },
+    {
+        "id": 267,
+        "nombre": "Beautifly",
+        "tipo": ["bicho", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/267.png",
+        "formas": []
+    },
+    {
+        "id": 268,
+        "nombre": "Cascoon",
+        "tipo": ["bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/268.png",
+        "formas": []
+    },
+    {
+        "id": 269,
+        "nombre": "Dustox",
+        "tipo": ["bicho", "veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/269.png",
+        "formas": []
+    },
+    {
+        "id": 270,
+        "nombre": "Lotad",
+        "tipo": ["agua", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/270.png",
+        "formas": []
+    },
+    {
+        "id": 271,
+        "nombre": "Lombre",
+        "tipo": ["agua", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/271.png",
+        "formas": []
+    },
+    {
+        "id": 272,
+        "nombre": "Ludicolo",
+        "tipo": ["agua", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/272.png",
+        "formas": []
+    },
+    {
+        "id": 273,
+        "nombre": "Seedot",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/273.png",
+        "formas": []
+    },
+    {
+        "id": 274,
+        "nombre": "Nuzleaf",
+        "tipo": ["planta", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/274.png",
+        "formas": []
+    },
+    {
+        "id": 275,
+        "nombre": "Shiftry",
+        "tipo": ["planta", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/275.png",
+        "formas": []
+    },
+    {
+        "id": 276,
+        "nombre": "Taillow",
+        "tipo": ["normal", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/276.png",
+        "formas": []
+    },
+    {
+        "id": 277,
+        "nombre": "Swellow",
+        "tipo": ["normal", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/277.png",
+        "formas": []
+    },
+    {
+        "id": 278,
+        "nombre": "Wingull",
+        "tipo": ["agua", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/278.png",
+        "formas": []
+    },
+    {
+        "id": 279,
+        "nombre": "Pelipper",
+        "tipo": ["agua", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/279.png",
+        "formas": []
+    },
+    {
+        "id": 280,
+        "nombre": "Ralts",
+        "tipo": ["psiquico", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/280.png",
+        "formas": []
+    },
+    {
+        "id": 281,
+        "nombre": "Kirlia",
+        "tipo": ["psiquico", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/281.png",
+        "formas": []
+    },
+    {
+        "id": 282,
+        "nombre": "Gardevoir",
+        "tipo": ["psiquico", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/282.png",
+        "formas": []
+    },
+    {
+        "id": 283,
+        "nombre": "Surskit",
+        "tipo": ["bicho", "agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/283.png",
+        "formas": []
+    },
+    {
+        "id": 284,
+        "nombre": "Masquerain",
+        "tipo": ["bicho", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/284.png",
+        "formas": []
+    },
+    {
+        "id": 285,
+        "nombre": "Shroomish",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/285.png",
+        "formas": []
+    },
+    {
+        "id": 286,
+        "nombre": "Breloom",
+        "tipo": ["planta", "lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/286.png",
+        "formas": []
+    },
+    {
+        "id": 287,
+        "nombre": "Slakoth",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/287.png",
+        "formas": []
+    },
+    {
+        "id": 288,
+        "nombre": "Vigoroth",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/288.png",
+        "formas": []
+    },
+    {
+        "id": 289,
+        "nombre": "Slaking",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/289.png",
+        "formas": []
+    },
+    {
+        "id": 290,
+        "nombre": "Nincada",
+        "tipo": ["bicho", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/290.png",
+        "formas": []
+    },
+    {
+        "id": 291,
+        "nombre": "Ninjask",
+        "tipo": ["bicho", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/291.png",
+        "formas": []
+    },
+    {
+        "id": 292,
+        "nombre": "Shedinja",
+        "tipo": ["bicho", "fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/292.png",
+        "formas": []
+    },
+    {
+        "id": 293,
+        "nombre": "Whismur",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/293.png",
+        "formas": []
+    },
+    {
+        "id": 294,
+        "nombre": "Loudred",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/294.png",
+        "formas": []
+    },
+    {
+        "id": 295,
+        "nombre": "Exploud",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/295.png",
+        "formas": []
+    },
+    {
+        "id": 296,
+        "nombre": "Makuhita",
+        "tipo": ["lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/296.png",
+        "formas": []
+    },
+    {
+        "id": 297,
+        "nombre": "Hariyama",
+        "tipo": ["lucha"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/297.png",
+        "formas": []
+    },
+    {
+        "id": 298,
+        "nombre": "Azurill",
+        "tipo": ["normal", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/298.png",
+        "formas": []
+    },
+    {
+        "id": 299,
+        "nombre": "Nosepass",
+        "tipo": ["roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/299.png",
+        "formas": []
+    },
+    {
+        "id": 300,
+        "nombre": "Skitty",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/300.png",
+        "formas": []
+    }
+,
+    {
+        "id": 301,
+        "nombre": "Delcatty",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/301.png",
+        "formas": []
+    },
+    {
+        "id": 302,
+        "nombre": "Sableye",
+        "tipo": ["siniestro", "fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/302.png",
+        "formas": []
+    },
+    {
+        "id": 303,
+        "nombre": "Mawile",
+        "tipo": ["acero", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/303.png",
+        "formas": []
+    },
+    {
+        "id": 304,
+        "nombre": "Aron",
+        "tipo": ["acero", "roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/304.png",
+        "formas": []
+    },
+    {
+        "id": 305,
+        "nombre": "Lairon",
+        "tipo": ["acero", "roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/305.png",
+        "formas": []
+    },
+    {
+        "id": 306,
+        "nombre": "Aggron",
+        "tipo": ["acero", "roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/306.png",
+        "formas": []
+    },
+    {
+        "id": 307,
+        "nombre": "Meditite",
+        "tipo": ["lucha", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/307.png",
+        "formas": []
+    },
+    {
+        "id": 308,
+        "nombre": "Medicham",
+        "tipo": ["lucha", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/308.png",
+        "formas": []
+    },
+    {
+        "id": 309,
+        "nombre": "Electrike",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/309.png",
+        "formas": []
+    },
+    {
+        "id": 310,
+        "nombre": "Manectric",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/310.png",
+        "formas": []
+    },
+    {
+        "id": 311,
+        "nombre": "Plusle",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/311.png",
+        "formas": []
+    },
+    {
+        "id": 312,
+        "nombre": "Minun",
+        "tipo": ["electrico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/312.png",
+        "formas": []
+    },
+    {
+        "id": 313,
+        "nombre": "Volbeat",
+        "tipo": ["bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/313.png",
+        "formas": []
+    },
+    {
+        "id": 314,
+        "nombre": "Illumise",
+        "tipo": ["bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/314.png",
+        "formas": []
+    },
+    {
+        "id": 315,
+        "nombre": "Roselia",
+        "tipo": ["planta", "veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/315.png",
+        "formas": []
+    },
+    {
+        "id": 316,
+        "nombre": "Gulpin",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/316.png",
+        "formas": []
+    },
+    {
+        "id": 317,
+        "nombre": "Swalot",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/317.png",
+        "formas": []
+    },
+    {
+        "id": 318,
+        "nombre": "Carvanha",
+        "tipo": ["agua", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/318.png",
+        "formas": []
+    },
+    {
+        "id": 319,
+        "nombre": "Sharpedo",
+        "tipo": ["agua", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/319.png",
+        "formas": []
+    },
+    {
+        "id": 320,
+        "nombre": "Wailmer",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/320.png",
+        "formas": []
+    },
+    {
+        "id": 321,
+        "nombre": "Wailord",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/321.png",
+        "formas": []
+    },
+    {
+        "id": 322,
+        "nombre": "Numel",
+        "tipo": ["fuego", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/322.png",
+        "formas": []
+    },
+    {
+        "id": 323,
+        "nombre": "Camerupt",
+        "tipo": ["fuego", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/323.png",
+        "formas": []
+    },
+    {
+        "id": 324,
+        "nombre": "Torkoal",
+        "tipo": ["fuego"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/324.png",
+        "formas": []
+    },
+    {
+        "id": 325,
+        "nombre": "Spoink",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/325.png",
+        "formas": []
+    },
+    {
+        "id": 326,
+        "nombre": "Grumpig",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/326.png",
+        "formas": []
+    },
+    {
+        "id": 327,
+        "nombre": "Spinda",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/327.png",
+        "formas": []
+    },
+    {
+        "id": 328,
+        "nombre": "Trapinch",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/328.png",
+        "formas": []
+    },
+    {
+        "id": 329,
+        "nombre": "Vibrava",
+        "tipo": ["tierra", "dragon"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/329.png",
+        "formas": []
+    },
+    {
+        "id": 330,
+        "nombre": "Flygon",
+        "tipo": ["tierra", "dragon"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/330.png",
+        "formas": []
+    },
+    {
+        "id": 331,
+        "nombre": "Cacnea",
+        "tipo": ["planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/331.png",
+        "formas": []
+    },
+    {
+        "id": 332,
+        "nombre": "Cacturne",
+        "tipo": ["planta", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/332.png",
+        "formas": []
+    },
+    {
+        "id": 333,
+        "nombre": "Swablu",
+        "tipo": ["normal", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/333.png",
+        "formas": []
+    },
+    {
+        "id": 334,
+        "nombre": "Altaria",
+        "tipo": ["dragon", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/334.png",
+        "formas": []
+    },
+    {
+        "id": 335,
+        "nombre": "Zangoose",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/335.png",
+        "formas": []
+    },
+    {
+        "id": 336,
+        "nombre": "Seviper",
+        "tipo": ["veneno"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/336.png",
+        "formas": []
+    },
+    {
+        "id": 337,
+        "nombre": "Lunatone",
+        "tipo": ["roca", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/337.png",
+        "formas": []
+    },
+    {
+        "id": 338,
+        "nombre": "Solrock",
+        "tipo": ["roca", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/338.png",
+        "formas": []
+    },
+    {
+        "id": 339,
+        "nombre": "Barboach",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/339.png",
+        "formas": []
+    },
+    {
+        "id": 340,
+        "nombre": "Whiscash",
+        "tipo": ["agua", "tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/340.png",
+        "formas": []
+    },
+    {
+        "id": 341,
+        "nombre": "Corphish",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/341.png",
+        "formas": []
+    },
+    {
+        "id": 342,
+        "nombre": "Crawdaunt",
+        "tipo": ["agua", "siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/342.png",
+        "formas": []
+    },
+    {
+        "id": 343,
+        "nombre": "Baltoy",
+        "tipo": ["tierra", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/343.png",
+        "formas": []
+    },
+    {
+        "id": 344,
+        "nombre": "Claydol",
+        "tipo": ["tierra", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/344.png",
+        "formas": []
+    },
+    {
+        "id": 345,
+        "nombre": "Lileep",
+        "tipo": ["roca", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/345.png",
+        "formas": []
+    },
+    {
+        "id": 346,
+        "nombre": "Cradily",
+        "tipo": ["roca", "planta"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/346.png",
+        "formas": []
+    },
+    {
+        "id": 347,
+        "nombre": "Anorith",
+        "tipo": ["roca", "bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/347.png",
+        "formas": []
+    },
+    {
+        "id": 348,
+        "nombre": "Armaldo",
+        "tipo": ["roca", "bicho"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/348.png",
+        "formas": []
+    },
+    {
+        "id": 349,
+        "nombre": "Feebas",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/349.png",
+        "formas": []
+    },
+    {
+        "id": 350,
+        "nombre": "Milotic",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/350.png",
+        "formas": []
+    }
+,
+    {
+        "id": 351,
+        "nombre": "Castform",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/351.png",
+        "formas": [
+            {
+                "nombre": "Castform (Soleado)",
+                "tipo": ["fuego"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10013.png"
+            },
+            {
+                "nombre": "Castform (Lluvia)",
+                "tipo": ["agua"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10014.png"
+            },
+            {
+                "nombre": "Castform (Nieve)",
+                "tipo": ["hielo"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10015.png"
+            }
+        ]
+    },
+    {
+        "id": 352,
+        "nombre": "Kecleon",
+        "tipo": ["normal"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/352.png",
+        "formas": []
+    },
+    {
+        "id": 353,
+        "nombre": "Shuppet",
+        "tipo": ["fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/353.png",
+        "formas": []
+    },
+    {
+        "id": 354,
+        "nombre": "Banette",
+        "tipo": ["fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/354.png",
+        "formas": []
+    },
+    {
+        "id": 355,
+        "nombre": "Duskull",
+        "tipo": ["fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/355.png",
+        "formas": []
+    },
+    {
+        "id": 356,
+        "nombre": "Dusclops",
+        "tipo": ["fantasma"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/356.png",
+        "formas": []
+    },
+    {
+        "id": 357,
+        "nombre": "Tropius",
+        "tipo": ["planta", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/357.png",
+        "formas": []
+    },
+    {
+        "id": 358,
+        "nombre": "Chimecho",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/358.png",
+        "formas": []
+    },
+    {
+        "id": 359,
+        "nombre": "Absol",
+        "tipo": ["siniestro"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/359.png",
+        "formas": []
+    },
+    {
+        "id": 360,
+        "nombre": "Wynaut",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/360.png",
+        "formas": []
+    },
+    {
+        "id": 361,
+        "nombre": "Snorunt",
+        "tipo": ["hielo"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/361.png",
+        "formas": []
+    },
+    {
+        "id": 362,
+        "nombre": "Glalie",
+        "tipo": ["hielo"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/362.png",
+        "formas": []
+    },
+    {
+        "id": 363,
+        "nombre": "Spheal",
+        "tipo": ["hielo", "agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/363.png",
+        "formas": []
+    },
+    {
+        "id": 364,
+        "nombre": "Sealeo",
+        "tipo": ["hielo", "agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/364.png",
+        "formas": []
+    },
+    {
+        "id": 365,
+        "nombre": "Walrein",
+        "tipo": ["hielo", "agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/365.png",
+        "formas": []
+    },
+    {
+        "id": 366,
+        "nombre": "Clamperl",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/366.png",
+        "formas": []
+    },
+    {
+        "id": 367,
+        "nombre": "Huntail",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/367.png",
+        "formas": []
+    },
+    {
+        "id": 368,
+        "nombre": "Gorebyss",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/368.png",
+        "formas": []
+    },
+    {
+        "id": 369,
+        "nombre": "Relicanth",
+        "tipo": ["agua", "roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/369.png",
+        "formas": []
+    },
+    {
+        "id": 370,
+        "nombre": "Luvdisc",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/370.png",
+        "formas": []
+    },
+    {
+        "id": 371,
+        "nombre": "Bagon",
+        "tipo": ["dragon"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/371.png",
+        "formas": []
+    },
+    {
+        "id": 372,
+        "nombre": "Shelgon",
+        "tipo": ["dragon"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/372.png",
+        "formas": []
+    },
+    {
+        "id": 373,
+        "nombre": "Salamence",
+        "tipo": ["dragon", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/373.png",
+        "formas": []
+    },
+    {
+        "id": 374,
+        "nombre": "Beldum",
+        "tipo": ["acero", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/374.png",
+        "formas": []
+    },
+    {
+        "id": 375,
+        "nombre": "Metang",
+        "tipo": ["acero", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/375.png",
+        "formas": []
+    },
+    {
+        "id": 376,
+        "nombre": "Metagross",
+        "tipo": ["acero", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/376.png",
+        "formas": []
+    },
+    {
+        "id": 377,
+        "nombre": "Regirock",
+        "tipo": ["roca"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/377.png",
+        "formas": []
+    },
+    {
+        "id": 378,
+        "nombre": "Regice",
+        "tipo": ["hielo"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/378.png",
+        "formas": []
+    },
+    {
+        "id": 379,
+        "nombre": "Registeel",
+        "tipo": ["acero"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/379.png",
+        "formas": []
+    },
+    {
+        "id": 380,
+        "nombre": "Latias",
+        "tipo": ["dragon", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/380.png",
+        "formas": []
+    },
+    {
+        "id": 381,
+        "nombre": "Latios",
+        "tipo": ["dragon", "psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/381.png",
+        "formas": []
+    },
+    {
+        "id": 382,
+        "nombre": "Kyogre",
+        "tipo": ["agua"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/382.png",
+        "formas": []
+    },
+    {
+        "id": 383,
+        "nombre": "Groudon",
+        "tipo": ["tierra"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/383.png",
+        "formas": []
+    },
+    {
+        "id": 384,
+        "nombre": "Rayquaza",
+        "tipo": ["dragon", "volador"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/384.png",
+        "formas": []
+    },
+    {
+        "id": 385,
+        "nombre": "Jirachi",
+        "tipo": ["acero", "hada"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/385.png",
+        "formas": []
+    },
+    {
+        "id": 386,
+        "nombre": "Deoxys",
+        "tipo": ["psiquico"],
+        "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/386.png",
+        "formas": [
+            {
+                "nombre": "Deoxys (Ataque)",
+                "tipo": ["psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10001.png"
+            },
+            {
+                "nombre": "Deoxys (Defensa)",
+                "tipo": ["psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10002.png"
+            },
+            {
+                "nombre": "Deoxys (Velocidad)",
+                "tipo": ["psiquico"],
+                "imagen": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10003.png"
+            }
+        ]
+    }
+]

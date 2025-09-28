@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+</head>
+<body>
+    <h2>Pokédex Nacional (gen1) </h2>
+
+    <h3>Buscar Pokémon</h3>
+
+    <!-- Entrada de búsqueda por ID o Nombre -->
+    <input type="text" id="idInput" placeholder="Ej: 25 o Pikachu" />
+    <button id="searchButton">Buscar</button>
+
+    <br><br>
+
+    <!-- Menú desplegable de tipos -->
+    <label for="typeSelect">O buscar por tipo:</label>
+    <select id="typeSelect">
+        <option value="">-- Selecciona un tipo --</option>
+        <option value="Normal">Normal</option>
+        <option value="Fuego">Fuego</option>
+        <option value="Agua">Agua</option>
+        <option value="Planta">Planta</option>
+        <option value="Eléctrico">Eléctrico</option>
+        <option value="Hielo">Hielo</option>
+        <option value="Hada">Hada</option>
+        <option value="Lucha">Lucha</option>
+        <option value="Veneno">Veneno</option>
+        <option value="Tierra">Tierra</option>
+        <option value="Volador">Volador</option>
+        <option value="Psíquico">Psíquico</option>
+        <option value="Bicho">Bicho</option>
+        <option value="Roca">Roca</option>
+        <option value="Fantasma">Fantasma</option>
+        <option value="Dragón">Dragón</option>
+    </select>
+    <button id="searchTypeButton">Buscar por tipo</button>
+
+    <hr>
+
+    <!-- Aquí se mostrarán los resultados -->
+    <div id="result"></div>
+
+    <script src="buscarp2.js"></script>
+</body>
+</html>

@@ -3,7 +3,7 @@ const dia = parseInt(prompt("qué día es hoy? (1-7)"));
 
 switch(dia) {
     case 1:
-        document.getElementById("demo").innerHTML= "es lunes";;
+        document.getElementById("demo").innerHTML= "es lunes";
         break;
     case 2:
         document.getElementById("demo").innerHTML = "es martes"; 
