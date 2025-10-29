@@ -1,0 +1,78 @@
+/* estilos.css */
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 150%;
+  height: 100%;
+  background: url('banner-772x250.png') repeat-x;
+  background-size: cover;
+  animation: scrollBackground 5s linear infinite;
+  
+}
+.obtaculo {
+  position: absolute;
+  bottom: 50.4%;
+  right: -60px;
+  width: 50px;
+  height: 50px;
+  animation: moverObstaculo 5s linear infinite;
+}
+.obtaculo img {
+  width: 100%;
+  height: 100%;
+}
+.player {
+  position: absolute;
+  bottom: 50.4%;
+  left: 50px;
+  width: 50px;
+  height: 50px;
+  }
+.player img {
+  width: 100%;
+  height: 100%;
+}
+.saltar {
+  animation: saltar 0.5s ease;
+}
+
+@keyframes scrollBackground {
+  0% {
+    transform: translateX(2%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes saltar {
+  0% {
+    bottom: 50.4%;
+  }
+  50% {
+    bottom: 70%;
+  }
+  100% {
+    bottom: 50.4%;
+  }
+}
+@keyframes moverObstac {
+  0% {
+    right: -60px;
+  }
+  100% {
+    left: 0px;
+  }
+}
